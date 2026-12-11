@@ -1,0 +1,9 @@
+[
+    {
+        "name": "MangaDex Lite",
+        "fileName": "mangadex_lite.js",
+        "key": "mangadex_lite",
+        "version": "1.0.0",
+        "description": "MangaDex 精简实现, 支持中文/英文筛选与原图/省流切换, 可直接作为自定义源模板"
+    }
+]
