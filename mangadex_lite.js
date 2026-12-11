@@ -23,7 +23,7 @@ class MangaDexLite extends ComicSource {
 
     // ⚠️ 部署后改成你的真实地址，例如：
     // https://cdn.jsdelivr.net/gh/<你>/<仓库>@main/venera-custom/mangadex_lite.js
-    url = "https://example.com/venera-custom/mangadex_lite.js"
+    url = "https://cdn.jsdelivr.net/gh/Ricardo-cmd-ui/venera-configs@main/mangadex_lite.js"
 
     api = "https://api.mangadex.org"
 
